@@ -1,7 +1,15 @@
 {
-  "name": "Reflix",
+  "name": "reflix",
   "version": "1.0.0",
   "description": "A discord bot for studying purposes",
   "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.26.4"
+  },
   "license": "MIT"
 }
